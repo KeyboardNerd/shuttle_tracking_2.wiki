@@ -1,4 +1,5 @@
-**hostname/vehicles**: Basic vehicle information    
+**hostname/vehicles**:    
+Basic vehicle information    
 Returns a lost of vehicles
 
     [{
@@ -8,7 +9,8 @@ Returns a lost of vehicles
         "Updated": "2016-09-15T19:57:24.994-04:00"
     }, .... ]
 
-**hostname/updates**: Vehicle location and status updates
+**hostname/updates**:    
+Vehicle location and status updates    
 Returns a list of detailed vehicles
 
     [{
@@ -24,7 +26,14 @@ Returns a list of detailed vehicles
         "created": "2016-11-16T16:55:28.86-05:00"
     }, ... ]
 
-**hostname/updates/message**: 
+**hostname/updates/message**:     
+Formatted message of vehicle's status    
+Returns the vehicle's status as a pretty string.    
+NOTE: currently incorrect. The message is not matched with a shuttle.
+    [
+        "\u003cb\u003eBus 85\u003c/b\u003e\u003cbr/\u003eTraveling North at\u003cbr/\u003e 33.7 mph as of 5:04PM",
+    ]
+
 
 hostname/routes
 
