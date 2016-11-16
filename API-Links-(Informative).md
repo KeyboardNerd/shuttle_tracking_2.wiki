@@ -30,6 +30,7 @@ Returns a list of detailed vehicles
 Formatted message of vehicle's status    
 Returns the vehicle's status as a pretty string.    
 NOTE: currently incorrect. The message is not matched with a shuttle.
+
     [
         "\u003cb\u003eBus 85\u003c/b\u003e\u003cbr/\u003eTraveling North at\u003cbr/\u003e 33.7 mph as of 5:04PM",
     ]
