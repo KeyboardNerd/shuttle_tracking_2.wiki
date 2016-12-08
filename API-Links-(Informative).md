@@ -1,3 +1,5 @@
+Below are API links for Shuttle Tracking v2, they are in webpage format. For instance, if you want to access "updates" page, you can visit "http://your-web-address/updates" to get the results.
+
 **`GET`hostname/vehicles**:    
 Basic vehicle information    
 Returns a lost of vehicles
