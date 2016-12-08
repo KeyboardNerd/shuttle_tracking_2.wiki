@@ -1,4 +1,4 @@
-**hostname/vehicles**:    
+**`GET`hostname/vehicles**:    
 Basic vehicle information    
 Returns a lost of vehicles
 
@@ -9,7 +9,7 @@ Returns a lost of vehicles
         "Updated": "2016-09-15T19:57:24.994-04:00"
     }, .... ]
 
-**hostname/updates**:    
+**`GET`hostname/updates**:    
 Vehicle location and status updates    
 Returns a list of detailed vehicles
 
@@ -26,7 +26,7 @@ Returns a list of detailed vehicles
         "created": "2016-11-16T16:55:28.86-05:00"
     }, ... ]
 
-**hostname/updates/message**:     
+**`GET`hostname/updates/message**:     
 Formatted message of vehicle's status    
 Returns the vehicle's status as a pretty string.    
 NOTE: currently incorrect. The message is not matched with a shuttle.
@@ -36,7 +36,10 @@ NOTE: currently incorrect. The message is not matched with a shuttle.
     ]
 
 
-hostname/routes
+**`GET`hostname/routes**
+Json response of all routes in the database. 
+The format of this json response is a list of route json strings. 
+The route json string's format is defined in routes.go
 
 hostname/routes/create
 
