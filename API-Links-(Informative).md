@@ -37,22 +37,31 @@ NOTE: currently incorrect. The message is not matched with a shuttle.
 
 
 **`GET`hostname/routes**
+
 Json response of all routes in the database. 
 The format of this json response is a list of route json strings. 
 The route json string's format is defined in routes.go
 
-hostname/routes/create
+**`POST`hostname/routes/create**
 
-hostname/routes/<id>
+*Description: Create a new route using the posted information.
+The format of the post request is defined in the front end. ( the hardcoded back end is to be improved )
 
-hostname/stops
+ *Request format:
+ *Response format:**Not specified**
 
-hostname/stops/create
+**`DELETE`hostname/routes/<id>**
+* Description: Delete the route specified by <id>
+* Response format: **Not specified**
 
-hostname/stops/<id>
+**`GET`hostname/stops**
+* Description: Find all route stops in the database and response with json
+* Response format: a list of json representation for stops (structure defined in routes.go)
 
-hostname/schedule
+**`POST`hostname/stops/create**
+* Description:
+* Response format:
 
-hostname/schedule/arrival
-
-hostname/schedule/arrival/by
+**`DELETE`hostname/stops/<id>**
+* Description:
+* Response format:
